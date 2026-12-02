@@ -1,10 +1,10 @@
 class Houdini < Formula
   desc "Hides the menu bar when the frontmost fullscreen app is playing in Now Playing"
   homepage "https://github.com/ViRGiL175/houdini"
-  url "https://github.com/ViRGiL175/houdini/archive/refs/tags/v0.19.2-ax.2.tar.gz"
+  url "https://github.com/ViRGiL175/houdini/archive/refs/tags/v0.19.2-ax.3.tar.gz"
   version "0.19.2"
-  revision 2
-  sha256 "1c6b745b54752104453fd59c28d0dde2ffb29eb59b9ced1c4f9af7b2d869554a"
+  revision 3
+  sha256 "6fee0abcb78846c43743398762f62d5706936fcb66a160aebb58488fbfcacac9"
   license "MIT"
 
   depends_on macos: :sequoia
